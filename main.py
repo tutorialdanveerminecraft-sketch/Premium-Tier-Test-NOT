@@ -47,4 +47,5 @@ async def on_ready():
     await bot.tree.sync()
     print(f"✅ Logged in as {bot.user}")
 
-bot.run(os.getenv("TOKEN"))
+bot.run(os.getenv("MTQzNTYzODA4MDIyMzgzODI4OQ.GRpDMO.lvbsEuJpQrRP4dEZ3vzuQLsABENQUN7T-s_fqU"))
+
